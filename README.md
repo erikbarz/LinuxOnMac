@@ -26,7 +26,7 @@ how to install ubuntu to an intel based MacBook Air
 	
 ## Icons
 	WhiteSur-icon-theme herunterladen
-	git clone https://github.com/vinceliuice/WhiteSur-icon-theme  && cd WhiteSur-gtk-theme && ./install.sh 
+	git clone https://github.com/vinceliuice/WhiteSur-icon-theme  && cd WhiteSur-icon-theme && ./install.sh 
 	Ggf. noch auswählen
 	
 ## Schriftart
